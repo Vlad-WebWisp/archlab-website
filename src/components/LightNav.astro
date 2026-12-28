@@ -1,0 +1,11 @@
+---
+const current = Astro.url.pathname.replace(/\/$/, '') || '/';
+const links = [{href:'/sketch-to-render',label:'Renders'},{href:'/office-automation',label:'Office Automation'},{href:'/pricing',label:'Pricing'},{href:'/contact',label:'Contact'}];
+---
+<a class="skip-link" href="#mainContent">Skip to content</a>
+<header class="site-header" id="top" aria-label="Site header">
+  <a class="site-wordmark" href="/" aria-label="ArchLab home"><img src="/brand-2026/assets/logo.svg" alt="" width="34" height="34"/><span>ArchLab</span></a>
+  <nav class="site-navigation" aria-label="Main navigation">{links.map(link => <a href={link.href} aria-current={current === link.href ? 'page' : undefined}>{link.label}</a>)}</nav>
+  <a class="site-login" href="https://client.archlab.pro/login">Log in</a>
+  <details class="site-menu"><summary>Menu</summary><nav aria-label="Mobile navigation">{links.map(link => <a href={link.href} aria-current={current === link.href ? 'page' : undefined}>{link.label}</a>)}<a href="https://client.archlab.pro/login">Log in</a></nav></details>
+</header>

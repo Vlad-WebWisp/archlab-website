@@ -1,10 +1,6 @@
 ---
-import Nav from '../components/Nav.astro';
-import Footer from '../components/Footer.astro';
-import '@fontsource/dm-sans/400.css';
-import '@fontsource/dm-sans/500.css';
-import '@fontsource/dm-sans/600.css';
-import '@fontsource/dm-sans/700.css';
+import Nav from '../components/LightNav.astro';
+import Footer from '../components/LightFooter.astro';
 import '../styles/global.css';
 
 interface Props {
@@ -12,9 +8,10 @@ interface Props {
   description: string;
   keywords?: string;
   ogImage?: string;
+  pageClass?: string;
 }
 
-const { title, description, keywords = 'ai for architects, sketch to render, architectural rendering, ai architecture, architecture ai', ogImage: ogImageProp } = Astro.props;
+const { title, description, keywords = 'ai for architects, sketch to render, architectural rendering, ai architecture, architecture ai', ogImage: ogImageProp, pageClass = '' } = Astro.props;
 
 const SITE = Astro.site ?? new URL('https://archlab.pro');
 const canonical = new URL(Astro.url.pathname, SITE).href;
@@ -24,12 +21,12 @@ const ogImage = new URL(ogImageProp ?? '/assets/archlab-logo.png', SITE).href;
 const orgSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'ArchLab AI',
-  legalName: 'ArchLab AI S.R.L.',
+  name: 'ArchLab',
+  legalName: 'ArchLab S.R.L.',
   url: SITE.href,
   logo: ogImage,
   description:
-    'Accuracy-first AI for architects — turn hand sketches into photorealistic renders, with photo-to-dimension extraction, CAD and BIM export on the roadmap.',
+    'AI concept visualization for architects and office-specific workflow configuration.',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Arad',
@@ -43,10 +40,11 @@ const orgSchema = {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFFFFF">
   <title>{title}</title>
   <meta name="description" content={description}>
   <meta name="keywords" content={keywords}>
-  <meta name="author" content="ArchLab AI S.R.L.">
+  <meta name="author" content="ArchLab S.R.L.">
   <link rel="canonical" href={canonical}>
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>
@@ -62,10 +60,10 @@ const orgSchema = {
   <link rel="icon" type="image/svg+xml" href="/brand-2026/assets/logo.svg">
   <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
   <slot name="head" />
-<link rel="stylesheet" href="/brand-2026/identity.css?v=3"/><script is:inline defer src="/brand-2026/motion.js"></script></head>
+<link rel="preload" href="/light-2026/fonts/montserrat-0.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="/light-2026/site.css?v=20261229"/><script is:inline defer src="/light-2026/site.js?v=20261229"></script></head>
 <body>
   <Nav />
-  <main class="page-content page-transition">
+  <main id="mainContent" class:list={['page-content', pageClass]}>
     <slot />
   </main>
   <Footer />
@@ -186,7 +184,7 @@ const orgSchema = {
         }
 
         // Other forms remain client-side placeholders (backend TBD).
-        showResult('Please email support@archlab.pro to send your enquiry.', '#D3F18B');
+        showResult('Please email support@archlab.pro to send your enquiry.', '#000000');
         btn.disabled = true;
         restore(false);
       });

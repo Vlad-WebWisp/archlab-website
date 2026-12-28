@@ -1,35 +1,26 @@
 # ArchLab
 
-> ArchLab is an accuracy-first AI platform for architects. Its live product turns hand-drawn sketches and concept images into photorealistic architectural renders in seconds. Unlike generic AI image tools, ArchLab is built to respect real proportions, so renders are suitable for client presentations and design development — not just inspiration.
+> ArchLab provides AI concept visualization for architects and office-specific workflow configuration.
 
-ArchLab is built by ArchLab AI S.R.L., based in Arad, Romania. The product is available at https://client.archlab.pro.
+ArchLab S.R.L. is based at str. Armoniei nr. 8, Arad, Romania. Trade register J2026034466007; CUI 54764325. Contact support@archlab.pro.
 
-## What ArchLab does today (live)
-- AI sketch to render: upload a sketch, concept image, or model screenshot (SketchUp, Revit, Rhino) and generate a photorealistic architectural render in seconds.
-- Accuracy-first: when something is ambiguous, ArchLab flags it and asks rather than inventing a detail or measurement.
+## Architectural visualization
+- Upload an architectural sketch, concept image or massing screenshot, explore materials and light, and prepare a concept image for client review.
+- Renders require professional review. They are not measured drawings, permit documentation or construction sets.
+- Monthly rendering plans in USD: Starter $19 / 500 credits; Pro $49 / 1,500 credits; Studio $99 / 4,000 credits.
+- Operation costs: 1K render 10 credits; 4K render 20; weather/light variation 5; initial edit 5; follow-up edit 3. Check current app charges before generating.
+- Product: https://archlab.pro/sketch-to-render
+- Rendering pricing: https://archlab.pro/pricing
+- App: https://client.archlab.pro/
 
-## Roadmap (in development)
-- Photo to dimensions: extract real, technical dimensions from site photos.
-- Editable CAD and blueprints: layer-separated DXF/DWG.
-- 3D, Revit and BIM/IFC outputs.
-- Interior design and decoration (later).
-
-## Key pages
-- Home: https://archlab.pro/
-- Sketch to render (product): https://archlab.pro/sketch-to-render
-- Roadmap and vision: https://archlab.pro/roadmap
-- For firms: https://archlab.pro/for-firms
-- Case studies: https://archlab.pro/case-studies
-- FAQ: https://archlab.pro/faq
-- Pricing: https://archlab.pro/pricing
-- Sign up / app: https://client.archlab.pro/signup
-- Waitlist (upcoming features): https://archlab.pro/waitlist
-
-## Who it is for
-Architects, interior designers, architecture firms, students, real estate developers, and contractors who need fast, presentation-ready visuals that stay true to their design intent.
-
-## Office Automation pilot
+## Office Automation
+- Office-specific workflow configuration, testing and training for Romanian architecture practices with 1–19 people, starting in Oradea and Arad.
+- Audit, setup and support scope are agreed with the practice. Contact ArchLab for an office-specific proposal.
+- Compatibility, licenses and data access are assessed before booking.
+- The service supports architect review. It does not certify compliance or replace architectural responsibility.
 - Service: https://archlab.pro/office-automation
-- Proposed office-specific workflow configuration for Romanian architecture offices of 1–19 people, starting in Oradea and Arad. Compatibility and pilot scope are assessed before booking.
-- Audit €150; standard setup €1,000; optional care €49/office/month, excluding VAT. Per-user ArchLab subscriptions and third-party licences are separate. Proposed euro subscription billing is not yet confirmed.
-- This is IT configuration and training, not architectural design, certification or signing.
+
+## Company and policies
+- Contact: https://archlab.pro/contact
+- Terms: https://archlab.pro/terms
+- Privacy: https://archlab.pro/privacy
